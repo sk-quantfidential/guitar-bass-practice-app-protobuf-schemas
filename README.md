@@ -1,0 +1,1 @@
+# guitar-bass-practice-app-protobuf-schemas
